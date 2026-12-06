@@ -1,8 +1,8 @@
 Architectures: amd64
-Date: Fri, 04 Dec 2026 07:49:07 +0000
+Date: Sun, 06 Dec 2026 15:28:23 +0000
 Description: Vimma, a keyboard-first browser
 Label: Vimma
 Origin: Vimma
 SHA256:
- a9d2d780212644b969cd2eab74d11b3ab37e65589b1ae2250d986af9d04d0395             4372 Packages
- 3d0bad8682ba2fb03e01d869efdfa889fc654e24120e6d1f9a1425e6dabbcf73              875 Packages.gz
+ dea03594c71d3055ec32fe181c4f1bdbe835d51f4677f8a25bf9313a48aa7c8f             5465 Packages
+ 17b9241079135c4d471dbbfd06edaced149546ba814120bd583f9429947761fc              943 Packages.gz
