@@ -1,12 +1,12 @@
+/apt/pool/v0.1.35/vimma_0.1.35_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.35/vimma_0.1.35_amd64.deb 302
 /apt/pool/v0.1.34/vimma_0.1.34_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.34/vimma_0.1.34_amd64.deb 302
 /apt/pool/v0.1.33/vimma_0.1.33_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.33/vimma_0.1.33_amd64.deb 302
 /apt/pool/v0.1.32/vimma_0.1.32_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.32/vimma_0.1.32_amd64.deb 302
 /apt/pool/v0.1.31/vimma_0.1.31_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.31/vimma_0.1.31_amd64.deb 302
-/apt/pool/v0.1.30/vimma_0.1.30_amd64.deb https://github.com/vimma-browser/vimma/releases/download/v0.1.30/vimma_0.1.30_amd64.deb 302
+/rpm/packages/v0.1.35/vimma-0.1.35-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.35/vimma-0.1.35-1.x86_64.rpm 302
 /rpm/packages/v0.1.34/vimma-0.1.34-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.34/vimma-0.1.34-1.x86_64.rpm 302
 /rpm/packages/v0.1.33/vimma-0.1.33-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.33/vimma-0.1.33-1.x86_64.rpm 302
 /rpm/packages/v0.1.32/vimma-0.1.32-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.32/vimma-0.1.32-1.x86_64.rpm 302
 /rpm/packages/v0.1.31/vimma-0.1.31-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.31/vimma-0.1.31-1.x86_64.rpm 302
-/rpm/packages/v0.1.30/vimma-0.1.30-1.x86_64.rpm https://github.com/vimma-browser/vimma/releases/download/v0.1.30/vimma-0.1.30-1.x86_64.rpm 302
-/arch/x86_64/vimma-bin-0.1.34-1-x86_64.pkg.tar.zst https://github.com/vimma-browser/vimma/releases/download/v0.1.34/vimma-bin-0.1.34-1-x86_64.pkg.tar.zst 302
-/arch/x86_64/vimma-bin-0.1.34-1-x86_64.pkg.tar.zst.sig https://github.com/vimma-browser/vimma/releases/download/v0.1.34/vimma-bin-0.1.34-1-x86_64.pkg.tar.zst.sig 302
+/arch/x86_64/vimma-bin-0.1.35-1-x86_64.pkg.tar.zst https://github.com/vimma-browser/vimma/releases/download/v0.1.35/vimma-bin-0.1.35-1-x86_64.pkg.tar.zst 302
+/arch/x86_64/vimma-bin-0.1.35-1-x86_64.pkg.tar.zst.sig https://github.com/vimma-browser/vimma/releases/download/v0.1.35/vimma-bin-0.1.35-1-x86_64.pkg.tar.zst.sig 302
